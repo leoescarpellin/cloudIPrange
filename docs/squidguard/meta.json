@@ -1,8 +1,8 @@
 {
-  "last_modified": "Wed, 18 Nov 2026 19:03:35 GMT",
-  "sha256": "6d13ab2829af590058f085b60cfbc2f235cab42231b6639062c4a331d15b311c",
-  "size_bytes": 26603256,
-  "size_mb": 25.37,
+  "last_modified": "Wed, 25 Nov 2026 19:03:37 GMT",
+  "sha256": "e43cc78198a20d5c858b82e92086c17be2d679396b5e82a0be9b8f2d2e41b3ce",
+  "size_bytes": 26641002,
+  "size_mb": 25.41,
   "category_count": 77,
   "categories": [
     "ads",
@@ -83,5 +83,5 @@
     "webhosting",
     "webmail"
   ],
-  "updated_at": "2026-11-18 19:15:16 UTC"
+  "updated_at": "2026-11-25 20:23:41 UTC"
 }
